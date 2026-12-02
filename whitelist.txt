@@ -1,0 +1,29 @@
+# 白名单：只有命中下列规则的流量走代理，其余全部直连
+# 语法（每行一条，# 开头为注释）：
+#   +域名            后缀匹配（含子域），例如 +google.com
+#   =域名            精确匹配，例如 =example.com
+#   ~关键词           域名关键词匹配，例如 ~google
+#   ip:1.2.3.4       单个 IP
+#   cidr:10.0.0.0/8  IP 段
+#   geosite:google   域名分类（需要 geosite.dat）
+#   geoip:us         IP 分类（需要 geoip.dat）
+#   direct:+xxx      强制直连（优先级高于代理规则），用于内部服务
+
+# 内部服务示例（取消注释后生效）：
+# direct:+.corp.example.com
+# direct:cidr:10.20.0.0/16
+
+# 常用境外服务示例：
++google.com
++youtube.com
++googleapis.com
++gstatic.com
++openai.com
++chatgpt.com
+
++jules.google
++labs.google
++withgoogle.com
++google.co.jp
++grok.com
++usercontent.goog

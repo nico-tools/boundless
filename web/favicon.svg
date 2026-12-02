@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="无界">
+  <title>无界</title>
+  <desc>黑底圆角方上的白色无限符号，中心断点制造一筆穿越另一筆的层次。</desc>
+  <rect width="64" height="64" rx="14" fill="#000000"/>
+  <path d="M32 32 C26 22 12 22 12 32 C12 42 26 42 32 32 C38 22 52 22 52 32 C52 42 38 42 32 32" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

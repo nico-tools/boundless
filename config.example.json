@@ -1,0 +1,40 @@
+{
+  "corePath": "bin/mihomo.exe",
+  "mixedPort": 7897,
+  "apiPort": 9097,
+  "webPort": 9090,
+  "systemProxy": true,
+  "autoStartCoreWithWeb": true,
+  "bypass": [
+    "localhost",
+    "127.0.0.1",
+    "*.local",
+    "<local>",
+    "10.*",
+    "192.168.*",
+    "172.16.*",
+    "172.17.*",
+    "172.18.*",
+    "172.19.*",
+    "172.20.*",
+    "172.21.*",
+    "172.22.*",
+    "172.23.*",
+    "172.24.*",
+    "172.25.*",
+    "172.26.*",
+    "172.27.*",
+    "172.28.*",
+    "172.29.*",
+    "172.30.*",
+    "172.31.*",
+    "169.254.*"
+  ],
+  "subscription": {
+    "type": "url",
+    "source": "<你的订阅地址，首次运行后由应用写入 config.json，勿提交>",
+    "cacheFile": "runtime/subscription.yaml"
+  },
+  "selectedNode": "",
+  "secret": "<首次运行自动生成随机 secret，勿提交>"
+}

@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# 运行时产物：含订阅缓存、节点服务器地址与密码、日志，严禁入库
+runtime/
+
+# 本地配置：含订阅地址 token 与 API secret，严禁入库（首次运行自动生成）
+config.json
+
+# WorkBuddy 工具数据
+.workbuddy/
+
+# 日志
+*.log
